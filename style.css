@@ -40,3 +40,104 @@ button, input[type="submit"], input[type="button"] {
   border: 1px solid rgba(168, 196, 232, 0.5) !important;
   cursor: pointer !important;
 }
+
+.dust-title {
+  position: relative;
+  display: inline-block;
+  margin: 0;
+  color: #f4f7fb;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  line-height: 1.2;
+  /* うっすらとした発光と奥行き */
+  text-shadow:
+    0 0 12px rgba(255, 255, 255, 0.22),
+    0 2px 18px rgba(140, 170, 215, 0.18);
+}
+
+/* 文字の下に広がる、落ちる白い塵の層（細かい粒を多重グラデーションで表現） */
+.dust-title::before,
+.dust-title::after {
+  content: "";
+  position: absolute;
+  left: -2%;
+  right: -2%;
+  top: 72%;
+  height: 75px;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  /* 下に向かって自然に消えるマスク */
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 100%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+/* 塵・レイヤー1（細かい粒がゆっくり落ちる） */
+.dust-title::before {
+  background-image:
+    radial-gradient(circle at 6% 12%, rgba(255,255,255,0.9) 1px, transparent 1.6px),
+    radial-gradient(circle at 12% 28%, rgba(255,255,255,0.6) 0.8px, transparent 1.4px),
+    radial-gradient(circle at 21% 18%, rgba(255,255,255,0.85) 1.1px, transparent 1.8px),
+    radial-gradient(circle at 29% 42%, rgba(255,255,255,0.5) 0.9px, transparent 1.5px),
+    radial-gradient(circle at 38% 15%, rgba(255,255,255,0.8) 1px, transparent 1.6px),
+    radial-gradient(circle at 46% 35%, rgba(255,255,255,0.55) 0.8px, transparent 1.4px),
+    radial-gradient(circle at 55% 22%, rgba(255,255,255,0.9) 1px, transparent 1.7px),
+    radial-gradient(circle at 64% 48%, rgba(255,255,255,0.45) 0.9px, transparent 1.5px),
+    radial-gradient(circle at 73% 14%, rgba(255,255,255,0.85) 1.1px, transparent 1.8px),
+    radial-gradient(circle at 82% 38%, rgba(255,255,255,0.55) 0.8px, transparent 1.4px),
+    radial-gradient(circle at 91% 20%, rgba(255,255,255,0.9) 1.1px, transparent 1.7px),
+    radial-gradient(circle at 96% 52%, rgba(255,255,255,0.4) 0.8px, transparent 1.4px);
+  animation: dust-fall-1 5.5s linear infinite;
+}
+
+/* 塵・レイヤー2（さらに淡い粒を少しずらして重ねる） */
+.dust-title::after {
+  opacity: 0.7;
+  background-image:
+    radial-gradient(circle at 9% 35%, rgba(255,255,255,0.7) 0.8px, transparent 1.4px),
+    radial-gradient(circle at 18% 10%, rgba(255,255,255,0.85) 1px, transparent 1.6px),
+    radial-gradient(circle at 26% 55%, rgba(255,255,255,0.45) 0.8px, transparent 1.4px),
+    radial-gradient(circle at 35% 28%, rgba(255,255,255,0.75) 1px, transparent 1.6px),
+    radial-gradient(circle at 49% 12%, rgba(255,255,255,0.8) 0.9px, transparent 1.5px),
+    radial-gradient(circle at 59% 40%, rgba(255,255,255,0.5) 0.8px, transparent 1.4px),
+    radial-gradient(circle at 69% 25%, rgba(255,255,255,0.75) 1px, transparent 1.6px),
+    radial-gradient(circle at 79% 58%, rgba(255,255,255,0.4) 0.8px, transparent 1.4px),
+    radial-gradient(circle at 88% 30%, rgba(255,255,255,0.8) 1px, transparent 1.6px),
+    radial-gradient(circle at 94% 16%, rgba(255,255,255,0.65) 0.8px, transparent 1.4px);
+  animation: dust-fall-2 7.5s linear infinite;
+}
+
+@keyframes dust-fall-1 {
+  0% {
+    transform: translateY(-6px);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.95;
+  }
+  80% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateY(34px);
+    opacity: 0;
+  }
+}
+
+@keyframes dust-fall-2 {
+  0% {
+    transform: translateY(-4px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(46px);
+    opacity: 0;
+  }
+}
