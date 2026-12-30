@@ -1,4 +1,6 @@
-.nebula-canvas {
+body {
+  background: #1a1626 !important;
+  color: #f2eef8 !important;
   background:
     radial-gradient(circle at 22% 30%, rgba(120, 148, 196, 0.24), transparent 34%),
     radial-gradient(circle at 78% 68%, rgba(214, 148, 86, 0.10), transparent 50%),
