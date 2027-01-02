@@ -587,3 +587,9 @@ body::before {
   transform: rotate(45deg) !important;
   border-radius: 2px !important;
 }
+
+/* 見出し帯は一色に */
+.diary-head { background: #141e36 !important; }
+
+/* 吹き出しのしっぽを消す */
+.diary-body .diary-box::before { display: none !important; }
