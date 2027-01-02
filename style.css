@@ -13,7 +13,7 @@ body {
 }
 
 /* ページ入場時の「せんねんのちり」カットイン */
-body::after {
+html::after {
   content: "せんねんのちり" !important;
   position: fixed !important;
   inset: 0 !important;
@@ -35,15 +35,14 @@ body::after {
   background-size: 240% 100%, 100% 100%, 100% 100% !important;
   background-position: 135% 0, 50% 50%, 50% 50% !important;
   opacity: 0 !important;
-  animation: sen-nen-cutin 2.4s cubic-bezier(.22,1,.36,1) forwards !important;
+  animation: sen-nen-cutin 4s ease forwards !important;
 }
 
 @keyframes sen-nen-cutin {
-  0% { opacity: 0; background-position: 135% 0, 50% 50%, 50% 50%; letter-spacing: .52em; filter: blur(8px); }
-  18% { opacity: 1; filter: blur(0); }
-  48% { opacity: 1; background-position: 50% 0, 50% 50%, 50% 50%; letter-spacing: .34em; }
-  76% { opacity: 1; background-position: -35% 0, 50% 50%, 50% 50%; }
-  100% { opacity: 0; background-position: -60% 0, 50% 50%, 50% 50%; letter-spacing: .3em; filter: blur(5px); visibility: hidden; }
+  0% { opacity: 0; }
+  15% { opacity: 1; }
+  70% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
 }
 
 /* 日記側の箱・枠を透明に */
