@@ -35,20 +35,10 @@ body::after {
 }
 
 @keyframes crab-cutin {
-  0% {
-    opacity: 0;
-    transform: translateX(-135%) skewX(-14deg);
-  }
-  18% {
-    opacity: 1;
-  }
-  72% {
-    opacity: 0.9;
-  }
-  100% {
-    opacity: 0;
-    transform: translateX(135%) skewX(-14deg);
-  }
+  0% { opacity: 0; transform: translateX(-135%) skewX(-14deg); }
+  18% { opacity: 1; }
+  72% { opacity: 0.9; }
+  100% { opacity: 0; transform: translateX(135%) skewX(-14deg); }
 }
 
 /* 日記側の箱・枠を透明に */
@@ -59,23 +49,13 @@ div, section, article, main, header, footer, table, td, th, form, fieldset {
   box-shadow: none !important;
 }
 
-/* モーダルやポップアップ類だけ読みやすさ優先で戻す場合 */
-[role="dialog"],
-.modal,
-.popover,
-.dropdown-menu,
-blockquote,
-pre {
+[role="dialog"], .modal, .popover, .dropdown-menu, blockquote, pre {
   background-color: rgba(15, 19, 26, 0.92) !important;
   backdrop-filter: blur(8px) !important;
 }
 
-a {
-  color: #a8c4e8 !important;
-}
-a:hover {
-  color: #d8e6f8 !important;
-}
+a { color: #a8c4e8 !important; }
+a:hover { color: #d8e6f8 !important; }
 
 input, textarea, select {
   background: rgba(255, 255, 255, 0.06) !important;
@@ -90,11 +70,11 @@ button, input[type="submit"], input[type="button"] {
   cursor: pointer !important;
 }
 
-h1.dust-title,
-.dust-title {
+h1.dust-title, .dust-title {
   position: relative !important;
   display: inline-block !important;
   margin: 0 !important;
+  padding-bottom: 90px !important;
   color: #f4f7fb !important;
   font-family: "Yu Mincho", "Hiragino Mincho ProN", serif !important;
   font-size: clamp(2.2rem, 6vw, 4rem) !important;
@@ -107,35 +87,60 @@ h1.dust-title,
     0 4px 20px rgba(15, 19, 26, 0.85) !important;
 }
 
-/* 文字の下に広がる、落ちる白い塵の層（細かい粒を多重グラデーションで表現） */
-h1.dust-title::before,
-h1.dust-title::after,
-.dust-title::before,
-.dust-title::after {
+/* タイトルの下に落ちていくチリ */
+h1.dust-title::before, h1.dust-title::after,
+.dust-title::before, .dust-title::after {
   content: "" !important;
   position: absolute !important;
   left: -2% !important;
   right: -2% !important;
-  top: 72% !important;
-  height: 75px !important;
+  top: 38% !important;
+  height: 110px !important;
   pointer-events: none !important;
   background-repeat: no-repeat !important;
-  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 100%) !important;
-  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 100%) !important;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%) !important;
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%) !important;
 }
 
-/* 塵・レイヤー1（細かい粒がゆっくり落ちる） */
-h1.dust-title::before,
-.dust-title::before {
+h1.dust-title::before, .dust-title::before {
   background-image:
-    radial-gradient(circle at 6% 12%, rgba(255,255,255,0.9) 1px, transparent 1.6px),
-    radial-gradient(circle at 12% 28%, rgba(168,224,255,0.72) 0.8px, transparent 1.4px),
-    radial-gradient(circle at 21% 18%, rgba(255,255,255,0.85) 1.1px, transparent 1.8px),
-    radial-gradient(circle at 29% 42%, rgba(218,92,74,0.58) 0.9px, transparent 1.5px),
-    radial-gradient(circle at 38% 15%, rgba(255,255,255,0.8) 1px, transparent 1.6px),
-    radial-gradient(circle at 46% 35%, rgba(168,224,255,0.65) 0.8px, transparent 1.4px),
-    radial-gradient(circle at 55% 22%, rgba(255,255,255,0.9) 1px, transparent 1.7px),
-    radial-gradient(circle at 64% 48%, rgba(235,138,72,0.52) 0.9px, transparent 1.5px),
-    radial-gradient(circle at 73% 14%, rgba(255,255,255,0.85) 1.1px, transparent 1.8px),
-    radial-gradient(circle at 82% 38%, rgba(168,224,255,0.65) 0.8px, transparent 1.4px),
-    radial-gradient
+    radial-gradient(circle at 6% 12%, rgba(255,255,255,0.95) 1.6px, transparent 2.4px),
+    radial-gradient(circle at 12% 28%, rgba(168,224,255,0.8) 1.3px, transparent 2.1px),
+    radial-gradient(circle at 21% 18%, rgba(255,255,255,0.9) 1.8px, transparent 2.7px),
+    radial-gradient(circle at 29% 42%, rgba(218,92,74,0.65) 1.4px, transparent 2.3px),
+    radial-gradient(circle at 38% 15%, rgba(255,255,255,0.88) 1.6px, transparent 2.4px),
+    radial-gradient(circle at 46% 35%, rgba(168,224,255,0.72) 1.3px, transparent 2.1px),
+    radial-gradient(circle at 55% 22%, rgba(255,255,255,0.95) 1.6px, transparent 2.5px),
+    radial-gradient(circle at 64% 48%, rgba(235,138,72,0.6) 1.4px, transparent 2.3px),
+    radial-gradient(circle at 73% 14%, rgba(255,255,255,0.9) 1.8px, transparent 2.7px),
+    radial-gradient(circle at 82% 38%, rgba(168,224,255,0.72) 1.3px, transparent 2.1px),
+    radial-gradient(circle at 91% 20%, rgba(255,255,255,0.88) 1.5px, transparent 2.4px) !important;
+  animation: dust-fall-1 5s linear infinite !important;
+}
+
+h1.dust-title::after, .dust-title::after {
+  background-image:
+    radial-gradient(circle at 9% 8%, rgba(255,255,255,0.85) 1.2px, transparent 2px),
+    radial-gradient(circle at 18% 36%, rgba(168,224,255,0.7) 1.5px, transparent 2.4px),
+    radial-gradient(circle at 33% 10%, rgba(255,255,255,0.9) 1.2px, transparent 2px),
+    radial-gradient(circle at 44% 44%, rgba(218,92,74,0.55) 1.3px, transparent 2.2px),
+    radial-gradient(circle at 58% 12%, rgba(255,255,255,0.85) 1.5px, transparent 2.4px),
+    radial-gradient(circle at 69% 34%, rgba(168,224,255,0.68) 1.2px, transparent 2px),
+    radial-gradient(circle at 79% 9%, rgba(255,255,255,0.9) 1.4px, transparent 2.3px),
+    radial-gradient(circle at 88% 42%, rgba(235,138,72,0.55) 1.2px, transparent 2px) !important;
+  animation: dust-fall-2 7s linear infinite !important;
+}
+
+@keyframes dust-fall-1 {
+  0% { transform: translateY(-18px); opacity: 0; }
+  18% { opacity: 1; }
+  82% { opacity: 0.75; }
+  100% { transform: translateY(72px); opacity: 0; }
+}
+
+@keyframes dust-fall-2 {
+  0% { transform: translateY(-26px); opacity: 0; }
+  22% { opacity: 0.9; }
+  80% { opacity: 0.6; }
+  100% { transform: translateY(84px); opacity: 0; }
+}
