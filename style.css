@@ -12,37 +12,31 @@ body {
   color: #e8ecf2 !important;
 }
 
-/* ページ入場時の「せんねんのちり」カットイン */
+/* ページ入場時の「かに星雲」カットイン（文字なし） */
 html::after {
-  content: "せんねんのちり" !important;
+  content: "" !important;
   position: fixed !important;
   inset: 0 !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
   pointer-events: none !important;
   z-index: 10000 !important;
-  color: rgba(244,247,251,.96) !important;
-  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif !important;
-  font-size: clamp(2rem, 7vw, 4.2rem) !important;
-  letter-spacing: .34em !important;
-  text-indent: .34em !important;
-  text-shadow: 0 0 18px rgba(168,224,255,.55), 0 0 42px rgba(120,148,196,.35) !important;
   background:
-    linear-gradient(115deg, transparent 34%, rgba(125,195,245,.28) 47%, rgba(215,246,255,.5) 50%, rgba(218,92,74,.2) 56%, transparent 68%),
-    radial-gradient(circle at 50% 48%, rgba(120,148,196,.24), transparent 46%),
-    rgba(8,11,17,.94) !important;
-  background-size: 240% 100%, 100% 100%, 100% 100% !important;
-  background-position: 135% 0, 50% 50%, 50% 50% !important;
+    linear-gradient(115deg, transparent 30%, rgba(218,92,74,.32) 42%, rgba(125,195,245,.55) 49%, rgba(235,250,255,.85) 51%, rgba(235,138,72,.38) 58%, transparent 72%),
+    radial-gradient(ellipse at 38% 46%, rgba(125,195,245,.42), transparent 42%),
+    radial-gradient(ellipse at 62% 54%, rgba(218,92,74,.34), transparent 44%),
+    radial-gradient(ellipse at 50% 50%, rgba(255,255,255,.16), transparent 34%),
+    rgba(8,11,17,.92) !important;
+  background-size: 260% 100%, 130% 130%, 130% 130%, 100% 100%, 100% 100% !important;
+  background-position: 140% 0, 30% 50%, 70% 50%, 50% 50%, 50% 50%;
+  background-repeat: no-repeat !important;
   opacity: 0;
-  animation: sen-nen-cutin 4s ease forwards;
+  animation: crab-nebula-cutin 2.8s cubic-bezier(.22,1,.36,1) forwards;
 }
 
-@keyframes sen-nen-cutin {
-  0% { opacity: 0; }
-  15% { opacity: 1; }
-  70% { opacity: 1; }
-  100% { opacity: 0; visibility: hidden; }
+@keyframes crab-nebula-cutin {
+  0% { opacity: 0; background-position: 140% 0, 30% 50%, 70% 50%, 50% 50%, 50% 50%; }
+  16% { opacity: 1; }
+  52% { opacity: 1; background-position: 50% 0, 46% 48%, 56% 52%, 50% 50%, 50% 50%; }
+  100% { opacity: 0; visibility: hidden; background-position: -50% 0, 58% 46%, 44% 54%, 50% 50%, 50% 50%; }
 }
 
 /* 日記側の箱・枠を透明に */
