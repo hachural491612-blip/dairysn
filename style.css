@@ -280,7 +280,8 @@ body::before {
 
 /* Discordっぽいメッセージボックス */
 .diary-msg {
-  max-width: 780px !important;
+  width: 92% !important;
+  max-width: 980px !important;
   margin: 1.4em auto !important;
   background: #313338 !important;
   color: #dbdee1 !important;
@@ -308,7 +309,7 @@ body::before {
   font-weight: 700 !important;
   letter-spacing: 0.12em !important;
 }
-.diary-head span:last-child { display: none !important; }
+.diary-head span { display: none !important; }
 .diary-head::before {
   content: "☾" !important;
   position: absolute !important;
@@ -410,5 +411,10 @@ body::before {
   color: #dbdee1 !important;
   font-size: 1.35em !important;
 }
-/* 吹き出しのしっぽを消す */
-.diary-body .diary-box::before { display: none !important; }
+
+/* 日記側のリンクと横線を薄く */
+hr { border-color: rgba(168,196,232,.18) !important; opacity: .55 !important; }
+body > a, body > div > a { opacity: .62 !important; }
+
+/* 名前と日付を横並びに */
+.diary-profile > div { display: flex !important; align-items: baseline !important; gap: 0.7em !important; }
