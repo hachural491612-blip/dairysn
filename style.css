@@ -556,3 +556,34 @@ body::before {
 
 /* 見出し帯の星屑の流れを止める */
 .diary-head::after { display: none !important; }
+
+/* 見出し帯を背景に馴染む暗めの藍色に */
+.diary-head {
+  background:
+    radial-gradient(ellipse at 22% 40%, rgba(58,72,140,.28), transparent 46%),
+    radial-gradient(ellipse at 78% 60%, rgba(24,38,84,.34), transparent 50%),
+    linear-gradient(100deg, #0c111c, #141e36 48%, #0c111c) !important;
+}
+
+/* 下バーのアイコンを手紙に */
+.diary-foot::after { content: "✉  ☺  ✦" !important; }
+
+/* 本文を吹き出し風に（左の青線なし） */
+.diary-body .diary-box {
+  position: relative !important;
+  border-left: none !important;
+  border-radius: 16px !important;
+  background: #383a40 !important;
+  padding: 1em 1.25em !important;
+}
+.diary-body .diary-box::before {
+  content: "" !important;
+  position: absolute !important;
+  left: -7px !important;
+  top: 22px !important;
+  width: 14px !important;
+  height: 14px !important;
+  background: #383a40 !important;
+  transform: rotate(45deg) !important;
+  border-radius: 2px !important;
+}
