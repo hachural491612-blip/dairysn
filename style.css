@@ -12,7 +12,7 @@ body {
   color: #e8ecf2 !important;
 }
 
-/* ページ入場時の「かに星雲」カットイン（文字なし） */
+/* ページ入場時の「日記を開く」カットイン（文字なし） */
 html::after {
   content: "" !important;
   position: fixed !important;
@@ -20,23 +20,21 @@ html::after {
   pointer-events: none !important;
   z-index: 10000 !important;
   background:
-    linear-gradient(115deg, transparent 30%, rgba(218,92,74,.32) 42%, rgba(125,195,245,.55) 49%, rgba(235,250,255,.85) 51%, rgba(235,138,72,.38) 58%, transparent 72%),
-    radial-gradient(ellipse at 38% 46%, rgba(125,195,245,.42), transparent 42%),
-    radial-gradient(ellipse at 62% 54%, rgba(218,92,74,.34), transparent 44%),
-    radial-gradient(ellipse at 50% 50%, rgba(255,255,255,.16), transparent 34%),
-    rgba(8,11,17,.92) !important;
-  background-size: 260% 100%, 130% 130%, 130% 130%, 100% 100%, 100% 100% !important;
-  background-position: 140% 0, 30% 50%, 70% 50%, 50% 50%, 50% 50%;
+    linear-gradient(to right, transparent 49.7%, rgba(215,246,255,.9) 50%, transparent 50.3%),
+    linear-gradient(105deg, rgba(8,11,17,.97), rgba(23,32,48,.96) 72%, rgba(120,148,196,.35)),
+    linear-gradient(255deg, rgba(8,11,17,.97), rgba(23,32,48,.96) 72%, rgba(120,148,196,.35)) !important;
+  background-size: 100% 100%, 50.5% 100%, 50.5% 100% !important;
+  background-position: 50% 50%, 0 50%, 100% 50%;
   background-repeat: no-repeat !important;
   opacity: 0;
-  animation: crab-nebula-cutin 2.8s cubic-bezier(.22,1,.36,1) forwards;
+  animation: diary-open-cutin 2.6s cubic-bezier(.65,0,.25,1) forwards;
 }
 
-@keyframes crab-nebula-cutin {
-  0% { opacity: 0; background-position: 140% 0, 30% 50%, 70% 50%, 50% 50%, 50% 50%; }
-  16% { opacity: 1; }
-  52% { opacity: 1; background-position: 50% 0, 46% 48%, 56% 52%, 50% 50%, 50% 50%; }
-  100% { opacity: 0; visibility: hidden; background-position: -50% 0, 58% 46%, 44% 54%, 50% 50%, 50% 50%; }
+@keyframes diary-open-cutin {
+  0% { opacity: 1; background-position: 50% 50%, 0 50%, 100% 50%; }
+  28% { opacity: 1; background-position: 50% 50%, 0 50%, 100% 50%; }
+  82% { opacity: 1; background-position: 50% 50%, -52% 50%, 152% 50%; }
+  100% { opacity: 0; visibility: hidden; background-position: 50% 50%, -56% 50%, 156% 50%; }
 }
 
 /* 日記側の箱・枠を透明に */
