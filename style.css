@@ -12,32 +12,6 @@ body {
   color: #e8ecf2 !important;
 }
 
-/* ページ入場時の「真っ白な日記を捲る」カットイン（文字なし） */
-html { perspective: 1400px !important; }
-html::after {
-  content: "" !important;
-  position: fixed !important;
-  inset: 0 !important;
-  pointer-events: none !important;
-  z-index: 10000 !important;
-  transform-origin: left center !important;
-  backface-visibility: hidden !important;
-  background:
-    linear-gradient(100deg, rgba(255,255,255,.95), rgba(244,246,248,.92) 42%, rgba(226,231,238,.9) 78%, rgba(205,213,226,.88)),
-    repeating-linear-gradient(to bottom, transparent 0 34px, rgba(120,148,196,.10) 34px 35px),
-    #f7f8fa !important;
-  box-shadow: 28px 0 60px rgba(0,0,0,.35) !important;
-  opacity: 1;
-  animation: diary-page-turn 2.8s cubic-bezier(.45,.05,.25,1) forwards;
-}
-
-@keyframes diary-page-turn {
-  0% { transform: rotateY(0deg); opacity: 1; }
-  22% { transform: rotateY(-7deg); opacity: 1; }
-  72% { transform: rotateY(-82deg); opacity: 1; }
-  100% { transform: rotateY(-112deg); opacity: 0; visibility: hidden; }
-}
-
 /* 日記側の箱・枠を透明に */
 div, section, article, main, header, footer, table, td, th, form, fieldset {
   background-color: transparent !important;
@@ -293,4 +267,13 @@ body::before {
     linear-gradient(to top, rgba(240,244,250,.48) 0%, rgba(232,236,242,.24) 34%, rgba(232,236,242,0) 78%) !important;
   background-repeat: no-repeat !important;
   transform-origin: bottom !important;
+}
+
+/* タイトルの「り」だけ、カーソルを合わせると背景色になる */
+.dust-title .ri {
+  transition: color .35s ease !important;
+}
+.dust-title .ri:hover {
+  color: #0f131a !important;
+  text-shadow: none !important;
 }
