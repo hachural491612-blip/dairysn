@@ -501,3 +501,58 @@ body::before {
   border-radius: 8px !important;
 }
 .diary-plus { background: #b5bac1 !important; color: #313338 !important; }
+
+/* Discordの入力欄っぽい下バー */
+.diary-foot {
+  background: #222327 !important;
+  border: 1px solid #1e1f22 !important;
+  border-radius: 10px !important;
+  padding: 0.85em 1em !important;
+  color: #949ba4 !important;
+}
+.diary-foot::after {
+  content: "🎁  ☺  ✦" !important;
+  margin-left: auto !important;
+  letter-spacing: 0.35em !important;
+  color: #b5bac1 !important;
+}
+.diary-plus {
+  background: transparent !important;
+  color: #dbdee1 !important;
+  font-size: 1.35em !important;
+}
+
+/* 見出し帯を藍色の夜空に */
+.diary-head {
+  background:
+    radial-gradient(ellipse at 22% 40%, rgba(88,101,242,.42), transparent 46%),
+    radial-gradient(ellipse at 78% 60%, rgba(38,64,140,.5), transparent 50%),
+    linear-gradient(100deg, #10182e, #1b2a52 48%, #10182e) !important;
+}
+
+/* アイコンを消す */
+.diary-avatar { display: none !important; }
+
+/* 見出し帯の右上 /// を消す */
+.diary-head span:last-child { display: none !important; }
+
+/* 見出し帯の右端で月が光る */
+.diary-head::before {
+  content: "☾" !important;
+  position: absolute !important;
+  right: 1.1em !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  color: #f4f7fb !important;
+  font-size: 1.35em !important;
+  text-shadow: 0 0 8px rgba(215,246,255,.95), 0 0 20px rgba(125,195,245,.75) !important;
+  pointer-events: none !important;
+  animation: head-moon-glow 3.6s ease-in-out infinite;
+}
+@keyframes head-moon-glow {
+  0%, 100% { opacity: .72; }
+  50% { opacity: 1; }
+}
+
+/* 見出し帯の星屑の流れを止める */
+.diary-head::after { display: none !important; }
