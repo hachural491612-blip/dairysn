@@ -278,265 +278,37 @@ body::before {
   text-shadow: none !important;
 }
 
-/* 日記の投稿箱（夜空色） */
-.diary-box {
-  background: rgba(18, 26, 40, 0.62) !important;
-  border-left: 2px solid rgba(125, 195, 245, 0.65) !important;
-  border-top: 1px solid rgba(168, 196, 232, 0.16) !important;
-  border-right: 1px solid rgba(168, 196, 232, 0.10) !important;
-  border-bottom: 1px solid rgba(168, 196, 232, 0.12) !important;
-  border-radius: 3px !important;
-  padding: 1.1em 1.3em !important;
-  margin: 1.2em auto !important;
-  max-width: 760px !important;
-  color: #e8ecf2 !important;
-  line-height: 1.95 !important;
-  letter-spacing: 0.04em !important;
-  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.28) !important;
-  backdrop-filter: blur(6px) !important;
-}
-.diary-box h2, .diary-box h3 {
-  color: #f4f7fb !important;
-  letter-spacing: 0.18em !important;
-  margin: 0 0 0.8em !important;
-}
-
-/* メッセージボックス風の日記 */
+/* Discordっぽいメッセージボックス */
 .diary-msg {
   max-width: 780px !important;
   margin: 1.4em auto !important;
-  background: rgba(14, 20, 32, 0.58) !important;
-  border: 1px solid rgba(168, 196, 232, 0.22) !important;
-  border-radius: 10px !important;
-  overflow: hidden !important;
-  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.32) !important;
-  backdrop-filter: blur(7px) !important;
-  color: #e8ecf2 !important;
-}
-.diary-head {
-  display: flex !important;
-  align-items: center !important;
-  gap: 0.8em !important;
-  padding: 0.75em 1.1em !important;
-  background: rgba(120, 148, 196, 0.18) !important;
-  border-bottom: 1px solid rgba(168, 196, 232, 0.22) !important;
-  letter-spacing: 0.12em !important;
-}
-.diary-body {
-  padding: 1.15em 1.35em !important;
-  line-height: 1.95 !important;
-  letter-spacing: 0.04em !important;
-}
-.diary-body .diary-box {
-  margin: 0.9em 0 !important;
-  max-width: none !important;
-}
-.diary-foot {
-  padding: 0.65em 1.1em !important;
-  background: rgba(120, 148, 196, 0.12) !important;
-  border-top: 1px solid rgba(168, 196, 232, 0.18) !important;
-  color: rgba(232, 236, 242, 0.72) !important;
-  font-size: 0.88em !important;
-  letter-spacing: 0.1em !important;
-}
-
-/* メッセージボックス風（見本の形に寄せた版） */
-.diary-msg {
-  background: #ffffff !important;
-  color: #222222 !important;
-  border: 1px solid #cfdbe6 !important;
-  border-radius: 4px !important;
-  backdrop-filter: none !important;
-}
-.diary-head {
-  background: #d7e3ec !important;
-  color: #222222 !important;
-  border-bottom: 1px solid #b9c9d8 !important;
-  font-weight: 700 !important;
-  justify-content: space-between !important;
-}
-.diary-profile {
-  display: flex !important;
-  align-items: center !important;
-  gap: 0.8em !important;
-  padding: 0.9em 1.1em 0.2em !important;
-}
-.diary-avatar {
-  width: 44px !important;
-  height: 44px !important;
-  border-radius: 50% !important;
-  background: #aebfd0 !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  font-size: 1.2em !important;
-  flex: 0 0 auto !important;
-}
-.diary-name { font-weight: 700 !important; line-height: 1.3 !important; }
-.diary-date { color: #666666 !important; font-size: 0.85em !important; line-height: 1.3 !important; }
-.diary-body { padding: 0.8em 1.1em 1.1em !important; }
-.diary-body .diary-box {
-  background: #eef2f5 !important;
-  color: #222222 !important;
-  border: none !important;
-  border-left: 3px solid #8aa0b4 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  backdrop-filter: none !important;
-  padding: 0.9em 1.1em !important;
-}
-.diary-foot {
-  margin: 0 1.1em 1em !important;
-  background: #eef2f5 !important;
-  color: #555555 !important;
-  border: none !important;
-  border-radius: 8px !important;
-  display: flex !important;
-  align-items: center !important;
-  gap: 0.7em !important;
-}
-.diary-plus {
-  width: 24px !important;
-  height: 24px !important;
-  border-radius: 50% !important;
-  background: #222222 !important;
-  color: #ffffff !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  flex: 0 0 auto !important;
-}
-
-/* 日記側で自動で入る改行の余白を消す */
-.diary-msg br { display: none !important; }
-.diary-profile { padding-bottom: 0 !important; }
-.diary-body { padding-top: 0.6em !important; }
-.diary-name, .diary-date { margin: 0 !important; }
-
-/* 見出し帯に星屑が流れる */
-.diary-head {
-  position: relative !important;
-  overflow: hidden !important;
-}
-.diary-head::after {
-  content: "" !important;
-  position: absolute !important;
-  inset: 0 !important;
-  pointer-events: none !important;
-  background-image:
-    radial-gradient(circle at 62.0% 70.3%, rgba(255,255,255,0.92) 0.98px, transparent 1.68px),
-    radial-gradient(circle at 73.5% 85.5%, rgba(255,255,255,0.63) 0.52px, transparent 1.22px),
-    radial-gradient(circle at 93.4% 62.5%, rgba(255,255,255,0.42) 1.04px, transparent 1.74px),
-    radial-gradient(circle at 47.0% 28.7%, rgba(255,255,255,0.69) 0.83px, transparent 1.53px),
-    radial-gradient(circle at 2.3% 26.2%, rgba(255,255,255,0.9) 0.67px, transparent 1.37px),
-    radial-gradient(circle at 76.0% 21.4%, rgba(255,255,255,0.43) 0.98px, transparent 1.68px),
-    radial-gradient(circle at 61.5% 18.6%, rgba(255,255,255,0.87) 0.5px, transparent 1.2px),
-    radial-gradient(circle at 21.5% 26.1%, rgba(255,255,255,0.87) 1.09px, transparent 1.79px),
-    radial-gradient(circle at 29.4% 88.8%, rgba(255,255,255,0.76) 0.82px, transparent 1.52px),
-    radial-gradient(circle at 21.1% 87.0%, rgba(255,255,255,0.93) 0.91px, transparent 1.61px),
-    radial-gradient(circle at 88.6% 33.1%, rgba(255,255,255,0.45) 0.72px, transparent 1.42px),
-    radial-gradient(circle at 15.3% 13.5%, rgba(255,255,255,0.71) 0.68px, transparent 1.38px),
-    radial-gradient(circle at 1.3% 64.9%, rgba(255,255,255,0.54) 0.7px, transparent 1.4px),
-    radial-gradient(circle at 81.2% 48.4%, rgba(255,255,255,0.64) 0.69px, transparent 1.39px),
-    radial-gradient(circle at 70.1% 12.8%, rgba(255,255,255,0.36) 1.09px, transparent 1.79px),
-    radial-gradient(circle at 74.5% 79.0%, rgba(255,255,255,0.82) 0.51px, transparent 1.21px),
-    radial-gradient(circle at 36.9% 56.6%, rgba(255,255,255,0.38) 0.51px, transparent 1.21px),
-    radial-gradient(circle at 18.7% 88.2%, rgba(255,255,255,0.8) 0.62px, transparent 1.32px),
-    radial-gradient(circle at 92.1% 87.1%, rgba(255,255,255,0.56) 0.71px, transparent 1.41px),
-    radial-gradient(circle at 52.4% 73.2%, rgba(255,255,255,0.8) 0.56px, transparent 1.26px),
-    radial-gradient(circle at 79.1% 80.2%, rgba(255,255,255,0.92) 0.52px, transparent 1.22px),
-    radial-gradient(circle at 9.9% 36.6%, rgba(255,255,255,0.9) 0.87px, transparent 1.57px),
-    radial-gradient(circle at 34.3% 85.6%, rgba(255,255,255,0.54) 0.83px, transparent 1.53px),
-    radial-gradient(circle at 32.0% 22.9%, rgba(255,255,255,0.44) 0.55px, transparent 1.25px),
-    radial-gradient(circle at 68.5% 91.7%, rgba(255,255,255,0.38) 0.6px, transparent 1.3px),
-    radial-gradient(circle at 97.7% 52.8%, rgba(255,255,255,0.49) 0.74px, transparent 1.44px),
-    radial-gradient(circle at 59.2% 77.4%, rgba(255,255,255,0.6) 0.77px, transparent 1.47px),
-    radial-gradient(circle at 6.5% 84.9%, rgba(255,255,255,0.65) 0.52px, transparent 1.22px),
-    radial-gradient(circle at 83.2% 19.0%, rgba(255,255,255,0.92) 0.94px, transparent 1.64px),
-    radial-gradient(circle at 62.8% 74.2%, rgba(255,255,255,0.61) 0.56px, transparent 1.26px),
-    radial-gradient(circle at 15.6% 79.0%, rgba(255,255,255,0.62) 0.68px, transparent 1.38px),
-    radial-gradient(circle at 98.9% 79.6%, rgba(255,255,255,0.62) 1.09px, transparent 1.79px),
-    radial-gradient(circle at 48.8% 69.3%, rgba(255,255,255,0.52) 0.79px, transparent 1.49px),
-    radial-gradient(circle at 40.6% 20.3%, rgba(255,255,255,0.94) 0.73px, transparent 1.43px),
-    radial-gradient(circle at 95.1% 60.7%, rgba(255,255,255,0.55) 0.8px, transparent 1.5px),
-    radial-gradient(circle at 9.7% 30.9%, rgba(255,255,255,0.87) 0.97px, transparent 1.67px) !important;
-  background-size: 360px 64px !important;
-  background-repeat: repeat !important;
-  opacity: .85;
-  animation: head-stardust 14s linear infinite;
-}
-@keyframes head-stardust {
-  from { background-position: 0 0; }
-  to { background-position: 360px 0; }
-}
-
-/* Discordっぽい見た目 */
-.diary-msg {
   background: #313338 !important;
   color: #dbdee1 !important;
   border: none !important;
   border-radius: 8px !important;
+  overflow: hidden !important;
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.32) !important;
   font-family: "gg sans", "Hiragino Sans", "Noto Sans JP", sans-serif !important;
 }
+.diary-msg:hover { background: #2e3035 !important; }
+.diary-msg br { display: none !important; }
+
 .diary-head {
-  background: #2b2d31 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 0.8em !important;
+  padding: 0.75em 1.1em !important;
+  background: #141e36 !important;
   color: #f2f3f5 !important;
   border-bottom: 1px solid #1e1f22 !important;
   box-shadow: 0 1px 0 rgba(0,0,0,.2) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
 }
-.diary-profile { padding-top: 1em !important; }
-.diary-avatar { background: #5865f2 !important; }
-.diary-name { color: #f2f3f5 !important; }
-.diary-date { color: #949ba4 !important; font-size: 0.75em !important; }
-.diary-body .diary-box {
-  background: #2b2d31 !important;
-  color: #dbdee1 !important;
-  border-left: 4px solid #5865f2 !important;
-  border-radius: 4px !important;
-}
-.diary-msg:hover { background: #2e3035 !important; }
-.diary-foot {
-  background: #383a40 !important;
-  color: #949ba4 !important;
-  border-radius: 8px !important;
-}
-.diary-plus { background: #b5bac1 !important; color: #313338 !important; }
-
-/* Discordの入力欄っぽい下バー */
-.diary-foot {
-  background: #222327 !important;
-  border: 1px solid #1e1f22 !important;
-  border-radius: 10px !important;
-  padding: 0.85em 1em !important;
-  color: #949ba4 !important;
-}
-.diary-foot::after {
-  content: "🎁  ☺  ✦" !important;
-  margin-left: auto !important;
-  letter-spacing: 0.35em !important;
-  color: #b5bac1 !important;
-}
-.diary-plus {
-  background: transparent !important;
-  color: #dbdee1 !important;
-  font-size: 1.35em !important;
-}
-
-/* 見出し帯を藍色の夜空に */
-.diary-head {
-  background:
-    radial-gradient(ellipse at 22% 40%, rgba(88,101,242,.42), transparent 46%),
-    radial-gradient(ellipse at 78% 60%, rgba(38,64,140,.5), transparent 50%),
-    linear-gradient(100deg, #10182e, #1b2a52 48%, #10182e) !important;
-}
-
-/* アイコンを消す */
-.diary-avatar { display: none !important; }
-
-/* 見出し帯の右上 /// を消す */
 .diary-head span:last-child { display: none !important; }
-
-/* 見出し帯の右端で月が光る */
 .diary-head::before {
   content: "☾" !important;
   position: absolute !important;
@@ -554,42 +326,89 @@ body::before {
   50% { opacity: 1; }
 }
 
-/* 見出し帯の星屑の流れを止める */
-.diary-head::after { display: none !important; }
-
-/* 見出し帯を背景に馴染む暗めの藍色に */
-.diary-head {
-  background:
-    radial-gradient(ellipse at 22% 40%, rgba(58,72,140,.28), transparent 46%),
-    radial-gradient(ellipse at 78% 60%, rgba(24,38,84,.34), transparent 50%),
-    linear-gradient(100deg, #0c111c, #141e36 48%, #0c111c) !important;
+.diary-profile {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.8em !important;
+  padding: 1em 1.1em 0 !important;
+}
+.diary-avatar { display: none !important; }
+.diary-name {
+  margin: 0 !important;
+  color: #f2f3f5 !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+}
+.diary-date {
+  margin: 0 !important;
+  color: #949ba4 !important;
+  font-size: 0.75em !important;
+  line-height: 1.3 !important;
 }
 
-/* 下バーのアイコンを手紙に */
-.diary-foot::after { content: "✉  ☺  ✦" !important; }
-
-/* 本文を吹き出し風に（左の青線なし） */
+.diary-body {
+  padding: 0.6em 1.1em 1.1em !important;
+  line-height: 1.95 !important;
+  letter-spacing: 0.04em !important;
+}
 .diary-body .diary-box {
   position: relative !important;
-  border-left: none !important;
-  border-radius: 16px !important;
-  background: #383a40 !important;
+  margin: 0.9em 0 !important;
+  max-width: none !important;
   padding: 1em 1.25em !important;
-}
-.diary-body .diary-box::before {
-  content: "" !important;
-  position: absolute !important;
-  left: -7px !important;
-  top: 22px !important;
-  width: 14px !important;
-  height: 14px !important;
   background: #383a40 !important;
-  transform: rotate(45deg) !important;
-  border-radius: 2px !important;
+  color: #dbdee1 !important;
+  border: none !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+  line-height: 1.95 !important;
+  letter-spacing: 0.04em !important;
+}
+.diary-box h2, .diary-box h3 {
+  color: #f4f7fb !important;
+  letter-spacing: 0.18em !important;
+  margin: 0 0 0.8em !important;
+}
+.diary-box p {
+  margin: 0 0 1em !important;
+  line-height: 1.95 !important;
+}
+.diary-box p:last-child { margin-bottom: 0 !important; }
+.diary-body .diary-box br {
+  display: block !important;
+  content: "" !important;
+  margin-bottom: 0.6em !important;
 }
 
-/* 見出し帯は一色に */
-.diary-head { background: #141e36 !important; }
-
+.diary-foot {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.7em !important;
+  margin: 0 1.1em 1em !important;
+  padding: 0.85em 1em !important;
+  background: #222327 !important;
+  color: #949ba4 !important;
+  border: 1px solid #1e1f22 !important;
+  border-radius: 10px !important;
+  font-size: 0.88em !important;
+  letter-spacing: 0.1em !important;
+}
+.diary-foot::after {
+  content: "✉  ☺  ✦" !important;
+  margin-left: auto !important;
+  letter-spacing: 0.35em !important;
+  color: #b5bac1 !important;
+}
+.diary-plus {
+  width: 24px !important;
+  height: 24px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+  background: transparent !important;
+  color: #dbdee1 !important;
+  font-size: 1.35em !important;
+}
 /* 吹き出しのしっぽを消す */
 .diary-body .diary-box::before { display: none !important; }
