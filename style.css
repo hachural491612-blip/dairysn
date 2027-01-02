@@ -406,3 +406,98 @@ body::before {
   justify-content: center !important;
   flex: 0 0 auto !important;
 }
+
+/* 日記側で自動で入る改行の余白を消す */
+.diary-msg br { display: none !important; }
+.diary-profile { padding-bottom: 0 !important; }
+.diary-body { padding-top: 0.6em !important; }
+.diary-name, .diary-date { margin: 0 !important; }
+
+/* 見出し帯に星屑が流れる */
+.diary-head {
+  position: relative !important;
+  overflow: hidden !important;
+}
+.diary-head::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  pointer-events: none !important;
+  background-image:
+    radial-gradient(circle at 62.0% 70.3%, rgba(255,255,255,0.92) 0.98px, transparent 1.68px),
+    radial-gradient(circle at 73.5% 85.5%, rgba(255,255,255,0.63) 0.52px, transparent 1.22px),
+    radial-gradient(circle at 93.4% 62.5%, rgba(255,255,255,0.42) 1.04px, transparent 1.74px),
+    radial-gradient(circle at 47.0% 28.7%, rgba(255,255,255,0.69) 0.83px, transparent 1.53px),
+    radial-gradient(circle at 2.3% 26.2%, rgba(255,255,255,0.9) 0.67px, transparent 1.37px),
+    radial-gradient(circle at 76.0% 21.4%, rgba(255,255,255,0.43) 0.98px, transparent 1.68px),
+    radial-gradient(circle at 61.5% 18.6%, rgba(255,255,255,0.87) 0.5px, transparent 1.2px),
+    radial-gradient(circle at 21.5% 26.1%, rgba(255,255,255,0.87) 1.09px, transparent 1.79px),
+    radial-gradient(circle at 29.4% 88.8%, rgba(255,255,255,0.76) 0.82px, transparent 1.52px),
+    radial-gradient(circle at 21.1% 87.0%, rgba(255,255,255,0.93) 0.91px, transparent 1.61px),
+    radial-gradient(circle at 88.6% 33.1%, rgba(255,255,255,0.45) 0.72px, transparent 1.42px),
+    radial-gradient(circle at 15.3% 13.5%, rgba(255,255,255,0.71) 0.68px, transparent 1.38px),
+    radial-gradient(circle at 1.3% 64.9%, rgba(255,255,255,0.54) 0.7px, transparent 1.4px),
+    radial-gradient(circle at 81.2% 48.4%, rgba(255,255,255,0.64) 0.69px, transparent 1.39px),
+    radial-gradient(circle at 70.1% 12.8%, rgba(255,255,255,0.36) 1.09px, transparent 1.79px),
+    radial-gradient(circle at 74.5% 79.0%, rgba(255,255,255,0.82) 0.51px, transparent 1.21px),
+    radial-gradient(circle at 36.9% 56.6%, rgba(255,255,255,0.38) 0.51px, transparent 1.21px),
+    radial-gradient(circle at 18.7% 88.2%, rgba(255,255,255,0.8) 0.62px, transparent 1.32px),
+    radial-gradient(circle at 92.1% 87.1%, rgba(255,255,255,0.56) 0.71px, transparent 1.41px),
+    radial-gradient(circle at 52.4% 73.2%, rgba(255,255,255,0.8) 0.56px, transparent 1.26px),
+    radial-gradient(circle at 79.1% 80.2%, rgba(255,255,255,0.92) 0.52px, transparent 1.22px),
+    radial-gradient(circle at 9.9% 36.6%, rgba(255,255,255,0.9) 0.87px, transparent 1.57px),
+    radial-gradient(circle at 34.3% 85.6%, rgba(255,255,255,0.54) 0.83px, transparent 1.53px),
+    radial-gradient(circle at 32.0% 22.9%, rgba(255,255,255,0.44) 0.55px, transparent 1.25px),
+    radial-gradient(circle at 68.5% 91.7%, rgba(255,255,255,0.38) 0.6px, transparent 1.3px),
+    radial-gradient(circle at 97.7% 52.8%, rgba(255,255,255,0.49) 0.74px, transparent 1.44px),
+    radial-gradient(circle at 59.2% 77.4%, rgba(255,255,255,0.6) 0.77px, transparent 1.47px),
+    radial-gradient(circle at 6.5% 84.9%, rgba(255,255,255,0.65) 0.52px, transparent 1.22px),
+    radial-gradient(circle at 83.2% 19.0%, rgba(255,255,255,0.92) 0.94px, transparent 1.64px),
+    radial-gradient(circle at 62.8% 74.2%, rgba(255,255,255,0.61) 0.56px, transparent 1.26px),
+    radial-gradient(circle at 15.6% 79.0%, rgba(255,255,255,0.62) 0.68px, transparent 1.38px),
+    radial-gradient(circle at 98.9% 79.6%, rgba(255,255,255,0.62) 1.09px, transparent 1.79px),
+    radial-gradient(circle at 48.8% 69.3%, rgba(255,255,255,0.52) 0.79px, transparent 1.49px),
+    radial-gradient(circle at 40.6% 20.3%, rgba(255,255,255,0.94) 0.73px, transparent 1.43px),
+    radial-gradient(circle at 95.1% 60.7%, rgba(255,255,255,0.55) 0.8px, transparent 1.5px),
+    radial-gradient(circle at 9.7% 30.9%, rgba(255,255,255,0.87) 0.97px, transparent 1.67px) !important;
+  background-size: 360px 64px !important;
+  background-repeat: repeat !important;
+  opacity: .85;
+  animation: head-stardust 14s linear infinite;
+}
+@keyframes head-stardust {
+  from { background-position: 0 0; }
+  to { background-position: 360px 0; }
+}
+
+/* Discordっぽい見た目 */
+.diary-msg {
+  background: #313338 !important;
+  color: #dbdee1 !important;
+  border: none !important;
+  border-radius: 8px !important;
+  font-family: "gg sans", "Hiragino Sans", "Noto Sans JP", sans-serif !important;
+}
+.diary-head {
+  background: #2b2d31 !important;
+  color: #f2f3f5 !important;
+  border-bottom: 1px solid #1e1f22 !important;
+  box-shadow: 0 1px 0 rgba(0,0,0,.2) !important;
+}
+.diary-profile { padding-top: 1em !important; }
+.diary-avatar { background: #5865f2 !important; }
+.diary-name { color: #f2f3f5 !important; }
+.diary-date { color: #949ba4 !important; font-size: 0.75em !important; }
+.diary-body .diary-box {
+  background: #2b2d31 !important;
+  color: #dbdee1 !important;
+  border-left: 4px solid #5865f2 !important;
+  border-radius: 4px !important;
+}
+.diary-msg:hover { background: #2e3035 !important; }
+.diary-foot {
+  background: #383a40 !important;
+  color: #949ba4 !important;
+  border-radius: 8px !important;
+}
+.diary-plus { background: #b5bac1 !important; color: #313338 !important; }
