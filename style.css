@@ -34,8 +34,8 @@ html::after {
     rgba(8,11,17,.94) !important;
   background-size: 240% 100%, 100% 100%, 100% 100% !important;
   background-position: 135% 0, 50% 50%, 50% 50% !important;
-  opacity: 0 !important;
-  animation: sen-nen-cutin 4s ease forwards !important;
+  opacity: 0;
+  animation: sen-nen-cutin 4s ease forwards;
 }
 
 @keyframes sen-nen-cutin {
@@ -300,12 +300,4 @@ body::before {
     linear-gradient(to top, rgba(240,244,250,.48) 0%, rgba(232,236,242,.24) 34%, rgba(232,236,242,0) 78%) !important;
   background-repeat: no-repeat !important;
   transform-origin: bottom !important;
-  animation: dust-pile 22s ease-in-out infinite !important;
-}
-
-@keyframes dust-pile {
-  0% { transform: scaleY(.45); opacity: .65; }
-  55% { transform: scaleY(.78); opacity: .9; }
-  88% { transform: scaleY(1); opacity: 1; }
-  100% { transform: scaleY(1.04); opacity: 0; }
 }
