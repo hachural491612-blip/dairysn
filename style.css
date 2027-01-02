@@ -277,3 +277,26 @@ body::before {
   color: #0f131a !important;
   text-shadow: none !important;
 }
+
+/* 日記の投稿箱（夜空色） */
+.diary-box {
+  background: rgba(18, 26, 40, 0.62) !important;
+  border-left: 2px solid rgba(125, 195, 245, 0.65) !important;
+  border-top: 1px solid rgba(168, 196, 232, 0.16) !important;
+  border-right: 1px solid rgba(168, 196, 232, 0.10) !important;
+  border-bottom: 1px solid rgba(168, 196, 232, 0.12) !important;
+  border-radius: 3px !important;
+  padding: 1.1em 1.3em !important;
+  margin: 1.2em auto !important;
+  max-width: 760px !important;
+  color: #e8ecf2 !important;
+  line-height: 1.95 !important;
+  letter-spacing: 0.04em !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.28) !important;
+  backdrop-filter: blur(6px) !important;
+}
+.diary-box h2, .diary-box h3 {
+  color: #f4f7fb !important;
+  letter-spacing: 0.18em !important;
+  margin: 0 0 0.8em !important;
+}
