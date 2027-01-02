@@ -300,3 +300,109 @@ body::before {
   letter-spacing: 0.18em !important;
   margin: 0 0 0.8em !important;
 }
+
+/* メッセージボックス風の日記 */
+.diary-msg {
+  max-width: 780px !important;
+  margin: 1.4em auto !important;
+  background: rgba(14, 20, 32, 0.58) !important;
+  border: 1px solid rgba(168, 196, 232, 0.22) !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.32) !important;
+  backdrop-filter: blur(7px) !important;
+  color: #e8ecf2 !important;
+}
+.diary-head {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.8em !important;
+  padding: 0.75em 1.1em !important;
+  background: rgba(120, 148, 196, 0.18) !important;
+  border-bottom: 1px solid rgba(168, 196, 232, 0.22) !important;
+  letter-spacing: 0.12em !important;
+}
+.diary-body {
+  padding: 1.15em 1.35em !important;
+  line-height: 1.95 !important;
+  letter-spacing: 0.04em !important;
+}
+.diary-body .diary-box {
+  margin: 0.9em 0 !important;
+  max-width: none !important;
+}
+.diary-foot {
+  padding: 0.65em 1.1em !important;
+  background: rgba(120, 148, 196, 0.12) !important;
+  border-top: 1px solid rgba(168, 196, 232, 0.18) !important;
+  color: rgba(232, 236, 242, 0.72) !important;
+  font-size: 0.88em !important;
+  letter-spacing: 0.1em !important;
+}
+
+/* メッセージボックス風（見本の形に寄せた版） */
+.diary-msg {
+  background: #ffffff !important;
+  color: #222222 !important;
+  border: 1px solid #cfdbe6 !important;
+  border-radius: 4px !important;
+  backdrop-filter: none !important;
+}
+.diary-head {
+  background: #d7e3ec !important;
+  color: #222222 !important;
+  border-bottom: 1px solid #b9c9d8 !important;
+  font-weight: 700 !important;
+  justify-content: space-between !important;
+}
+.diary-profile {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.8em !important;
+  padding: 0.9em 1.1em 0.2em !important;
+}
+.diary-avatar {
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  background: #aebfd0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 1.2em !important;
+  flex: 0 0 auto !important;
+}
+.diary-name { font-weight: 700 !important; line-height: 1.3 !important; }
+.diary-date { color: #666666 !important; font-size: 0.85em !important; line-height: 1.3 !important; }
+.diary-body { padding: 0.8em 1.1em 1.1em !important; }
+.diary-body .diary-box {
+  background: #eef2f5 !important;
+  color: #222222 !important;
+  border: none !important;
+  border-left: 3px solid #8aa0b4 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  padding: 0.9em 1.1em !important;
+}
+.diary-foot {
+  margin: 0 1.1em 1em !important;
+  background: #eef2f5 !important;
+  color: #555555 !important;
+  border: none !important;
+  border-radius: 8px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.7em !important;
+}
+.diary-plus {
+  width: 24px !important;
+  height: 24px !important;
+  border-radius: 50% !important;
+  background: #222222 !important;
+  color: #ffffff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+}
